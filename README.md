@@ -1,34 +1,68 @@
-# Uzma Afzal – Developer Portfolio
+# Datheon Full Stack Web Development Internship
 
-A responsive developer portfolio styled with **Tailwind CSS**, built with semantic HTML5 and vanilla JavaScript (ES6+).
+Projects built by **Uzma Afzal** during the Full Stack Web Development internship at Datheon, using HTML5, CSS3, Tailwind CSS and vanilla JavaScript (ES6+).
 
-**Sections:** Header, Hero, About, Skills grid, Featured projects (working demo popups), Resume (CV viewer and PDF download), Contact, Footer.
-**Features:** mobile-first layout (Flexbox and CSS Grid), dark/light theme toggle, smooth scrolling, hamburger menu, project modals.
+**Live portfolio:** https://receptive-azure-sardine-68.hostingersite.com/
+
+## Projects
+
+| # | Project | What it is | Live demo |
+|---|---------|-----------|-----------|
+| 1 | **Developer Portfolio** | Responsive personal portfolio with About, Skills, Projects, Resume and Contact sections | [Open](https://receptive-azure-sardine-68.hostingersite.com/) |
+| 2 | **Taskflow – Task Manager** | Task manager to add, edit, complete and delete tasks | _add link after deploying_ |
+| 3 | **MarketLane Store** | Online store front-end built with HTML, CSS and JavaScript | _add link after deploying_ |
+
+### 1. Developer Portfolio
+- Mobile-first layout with Flexbox and CSS Grid
+- Dark / light theme toggle
+- Smooth scrolling and hamburger menu
+- Project demo popups (modals)
+- CV viewer with PDF download
+
+### 2. Taskflow – Task Manager
+- Add, edit, complete and delete tasks
+- Categories (Work, Personal, Study, Other) and due dates with overdue highlighting
+- Search, status filter (All / Active / Completed) and category filter
+- Drag-and-drop reordering
+- Progress bar and light / dark theme
+- Tasks are saved in the browser with `localStorage`, so they stay after a refresh
+
+### 3. MarketLane Store
+- Online store front-end built with HTML, CSS and JavaScript
 
 ## Project structure
 
 ```
-index.html            the site (Tailwind utility classes, CV and photo embedded)
+index.html            portfolio (Tailwind utility classes)
 styles.css            compiled Tailwind CSS (generated, already included)
-src/input.css         Tailwind entry file (@tailwind base, components, utilities)
+input.css             Tailwind entry file
 tailwind.config.js    Tailwind configuration (dark mode, fonts)
 package.json          Tailwind dependency and build scripts
 resume.pdf            standalone copy of the CV
+taskflow/
+  index.html          Taskflow task manager
+marketlane/
+  index.html          MarketLane store
 ```
 
-## Deploy on GitHub and Hostinger 
+## Run locally
 
-1. Create a new repository on GitHub. Upload **all files in this folder** (keep the `src` folder) to the root of the repo.
-2. Go to vercel.com, sign in with GitHub and choose **Add New → Project**, then import the repository.
-3. Leave **Framework Preset** as "Other" and leave the build settings empty (`styles.css` is already built).
-4. Click **Deploy**. Your live link looks like `https://your-repo.vercel.app`.
+No build step is needed to view the projects. Download the repository and open any `index.html` in your browser.
 
-Vercel redeploys automatically every time you push a change to GitHub.
+To change the portfolio styles:
 
-## Editing the styles
-
-```bash
+```
 npm install
 npm run watch    # rebuilds styles.css while you edit index.html
 npm run build    # one-time minified build
 ```
+
+## Deployment
+
+- **Portfolio:** hosted on Hostinger (files uploaded to `public_html`).
+- **Taskflow and MarketLane:** static pages, so they can be hosted for free on Vercel or GitHub Pages. Import this repository, keep the framework preset as "Other" and leave the build settings empty.
+
+## Author
+
+**Uzma Afzal** – Aspiring Full Stack Developer, Multan, Pakistan
+Portfolio: https://receptive-azure-sardine-68.hostingersite.com/
