@@ -16,7 +16,7 @@ package.json          Tailwind dependency and build scripts
 resume.pdf            standalone copy of the CV
 ```
 
-## Deploy on GitHub and Vercel
+## Deploy on GitHub and Hostinger 
 
 1. Create a new repository on GitHub. Upload **all files in this folder** (keep the `src` folder) to the root of the repo.
 2. Go to vercel.com, sign in with GitHub and choose **Add New → Project**, then import the repository.
